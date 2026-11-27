@@ -11,7 +11,7 @@ export default function TermsPage() {
         <h1 className="font-display text-3xl md:text-4xl font-bold mb-2">
           Terms of Service
         </h1>
-        <p className="text-sm text-muted mb-12">Last Updated: 1 November 2026</p>
+        <p className="text-sm text-muted mb-12">Last Updated: 26 November 2026</p>
 
         <div className="space-y-10 text-foreground/90 leading-relaxed">
           <section>
@@ -90,9 +90,10 @@ export default function TermsPage() {
             <p>
               Calorie, macronutrient, and body-composition numbers are
               mathematical estimates based on user input and standard nutritional
-              databases. Where connected, WHOOP recovery and strain metrics are
-              imported for athletic conditioning context only. The App displays
-              no clinical diagnostic readings.
+              databases. Where connected via optional cloud OAuth, WHOOP
+              recovery, strain, sleep, and step metrics are imported for athletic
+              conditioning context only. The App displays no clinical diagnostic
+              readings (such as ECGs, blood glucose, or blood pressure).
             </p>
           </section>
 
@@ -101,14 +102,12 @@ export default function TermsPage() {
               6. AI Features &amp; Coach Assistance
             </h2>
             <p>
-              Peakform provides AI-powered tools that assist coaches in drafting
-              personalized workout routines and nutrition protocols, as well as
-              parsing natural-language meal logs. These features utilize
-              pseudonymized athletic parameters and require your affirmative
-              consent before first use, which can be turned on or off at any time
-              in Settings. All AI outputs are approximate athletic suggestions
-              reviewed by your coach and do not constitute medical advice or
-              automated clinical decisions.
+              Peakform uses Google Gemini to estimate meals from your
+              descriptions and to help coaches draft workout or nutrition plans.
+              You give permission before each meal estimate and can enable or
+              withdraw permission for future coach drafts in Settings. AI
+              results are estimates for athletic use and are not medical advice.
+              Review them before using them.
             </p>
           </section>
 
@@ -191,9 +190,9 @@ export default function TermsPage() {
               13. Account Termination &amp; Deletion
             </h2>
             <p>
-              You may delete your account at any time in settings, immediately
-              purging your profile and records. We may suspend access for breach
-              of terms or upon conclusion of your coaching engagement.
+              You can delete your Peakform account and saved records in
+              Settings. We may suspend access for breach of terms or upon
+              conclusion of your coaching engagement.
             </p>
           </section>
 
